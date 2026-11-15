@@ -1,75 +1,365 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>About | Khushi Gajjar</title>
-        <meta name="description" content="Khushi Gajjar, data science and AI student in Paris, building pipelines, RAG apps and edge vision systems.">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="styles.css">
-    </head>
-        <body>
-    <header>
-        <div class="wrap"><a class="brand" href="index.html">
-            <span class="badge">KG</span>Khushi Gajjar</a>
-            <nav id="nav">
-                <a href="index.html">Home</a>
-                <a href="work.html">Work</a>
-                <a href="projects.html">Projects</a>
-                <a href="writing.html">Writing</a>
-                <a href="about.html" class="on">About</a>
-            </nav>
-            <div class="tools">
-                <button class="icon" id="theme" aria-label="Toggle dark mode"></button>
-                <a class="btn" href="about.html#contact">Contact</a>
-                <button class="icon menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
-            </div>
-        </div>
-    </header>
-    <main>
-        <div class="wrap">
-            <h1>About me</h1>
-            <div class="atop">
-                <div>
-                    <p class="lede" style="max-width:none">Hi, I'm Khushi. I'm studying for a Master's in 
-                        Data Intelligence at ISEP in Paris, after a B.Tech in Computer Science in India.</p>
-                    <p class="para">I like problems where the data is messy, the answer is not obvious, and the 
-                        solution has to work beyond a notebook. So far that has meant resume screening, public-data 
-                        pipelines, document question answering, and computer vision on small devices.</p>
-                    <p class="para">I care about explaining my work. I have walked HR through how a ranking 
-                        model scores people, and I show the source page next to every answer my chatbot gives.</p>
-                    <p class="para">I'm looking for a 6-month data science internship starting February 2027. 
-                        I speak English, French, Gujarati and Hindi.</p>
-                </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>About | Khushi Gajjar</title>
+  <meta name="description" content="Meet Khushi Gajjar, an AI Engineer Intern candidate and Master's student in Data Intelligence at ISEP Paris. Explore her experience, education and technical skills.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <div class="wrap">
+
+    <a class="brand" href="index.html">
+      <span class="badge">KG</span>Khushi Gajjar
+    </a>
+
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html">Projects</a>
+      <a href="writing.html">Writing</a>
+      <a href="about.html" class="on">About</a>
+    </nav>
+
+    <div class="tools">
+      <button class="icon" id="theme" aria-label="Toggle dark mode"></button>
+      <a class="btn" href="#contact">Contact</a>
+      <button class="icon menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+
+  <!-- INTRODUCTION -->
+
+  <h1>About me</h1>
+
+  <div class="atop">
+
     <div>
-        <div class="photo">
-            <span>KG</span>
-            <img src="photo.jpg" alt="Khushi Gajjar" onerror="this.remove()">
+
+      <p class="lede" style="max-width:none">
+        Hi, I'm Khushi. I'm a Master's student in Data Intelligence
+        at ISEP Paris, with a background in Computer Science from India.
+      </p>
+
+      <p class="para">
+        I enjoy building things with data and AI, especially when a
+        project involves more than training a model. I've worked on
+        document question-answering systems, computer vision,
+        machine learning applications and data pipelines.
+      </p>
+
+      <p class="para">
+        My recent work has included building a bilingual RAG application
+        with multilingual embeddings and ChromaDB, developing an
+        object-detection system for edge devices, and working on a
+        data pipeline combining energy and environmental information.
+      </p>
+
+      <p class="para">
+        I also care about understanding how a system reaches its
+        results. For example, I built a resume-ranking tool where
+        the scoring logic could be explained to HR, and a document
+        chatbot that provides references to its source material.
+      </p>
+
+      <p class="para">
+        I'm currently looking for a six-month end-of-studies internship
+        as an AI Engineer, starting in January 2027. I'm particularly
+        interested in applied AI, Generative AI, RAG and machine learning.
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <div class="photo">
+        <span>KG</span>
+        <img src="photo.jpg" alt="Portrait of Khushi Gajjar" onerror="this.remove()">
+      </div>
+
+      <div class="box">
+
+        <h3>Technical skills</h3>
+
+        <p class="cat">Programming & data</p>
+        <div class="tags">
+          <span>Python</span>
+          <span>SQL</span>
+          <span>PostgreSQL</span>
+          <span>Java</span>
+          <span>Pandas</span>
+          <span>Spark</span>
         </div>
-    <div class="box">
-        <h3>Toolbox</h3>
-        <div class="tags"><span>Python</span><span>SQL</span><span>PyTorch</span><span>TensorFlow</span>
-            <span>scikit-learn</span><span>spaCy</span><span>LangChain</span><span>ChromaDB</span><span>Spark</span>
-            <span>Airflow</span><span>Docker</span><span>AWS</span><span>Azure</span><span>Git</span><span>MLflow</span>
-            <span>Streamlit</span>
+
+        <p class="cat" style="margin-top:18px">AI & machine learning</p>
+        <div class="tags">
+          <span>PyTorch</span>
+          <span>TensorFlow</span>
+          <span>scikit-learn</span>
+          <span>spaCy</span>
+          <span>Hugging Face</span>
+          <span>LLMs</span>
+          <span>RAG</span>
+          <span>ChromaDB</span>
         </div>
+
+        <p class="cat" style="margin-top:18px">Development & tools</p>
+        <div class="tags">
+          <span>Flask</span>
+          <span>Streamlit</span>
+          <span>Docker</span>
+          <span>Airflow</span>
+          <span>Elasticsearch</span>
+          <span>Git</span>
+          <span>GitHub Actions</span>
+          <span>MLflow</span>
+          <span>W&B</span>
+          <span>AWS</span>
+          <span>Azure</span>
+        </div>
+
+      </div>
+
     </div>
+
+  </div>
+
+
+  <!-- EXPERIENCE -->
+
+  <h2 class="sec">Experience</h2>
+
+  <div class="line">
+
+    <div class="ld">Jun – Sep 2026</div>
+
+    <div>
+      <b>Volunteer Developer · Festival de la Culture</b>
+
+      <p>
+        Worked in a five-person development team on a festival
+        application built with Flutter and Firebase. Contributed
+        to the application development and team workflow using
+        GitHub. The app reached more than 1,000 downloads on
+        Google Play.
+      </p>
     </div>
+
+  </div>
+
+
+  <div class="line">
+
+    <div class="ld">Jan – May 2025</div>
+
+    <div>
+      <b>AI &amp; ML Intern · Param Group, India</b>
+
+      <p>
+        Developed a Streamlit resume-ranking application combining
+        spaCy-based keyword matching (70%) with TF-IDF cosine
+        similarity (30%). Also built a T20 next-over prediction
+        project using approximately 10,500 over records, with
+        data processing and model experiments tracked using MLflow.
+      </p>
     </div>
-    <h2 class="sec">Experience</h2>
-    <div class="line"><div class="ld">Jul 2026 – now</div>
-    <div><b>Developer, volunteer · Festival de la Culture</b><p>Built a Flutter and Firebase festival app in a team of 5. 
-        It is on Google Play and the App Store with 1,000+ downloads.</p></div></div><div class="line">
-            <div class="ld">Jan – May 2025</div><div><b>AI &amp; ML Intern · Param Group, India</b>
-                <p>Built a BERT and spaCy model to rank job candidates and explained the scores to HR. Also trained an
-                     ensemble model for live T20 score prediction (89% accuracy).</p></div></div><div class="line">
-                        <div class="ld">May – Jun 2024</div>
-                        <div><b>Data Science &amp; ML Intern · BrainyBeam Technologies, India</b>
-                            <p>Cleaned 7,254 records, built 13 features, and trained KNN and Random Forest models for car price prediction (R² 0.92).</p></div></div><div class="line"><div class="ld">Jun – Jul 2023</div><div><b>Cloud Computing Intern · Academor, India</b><p>Set up cloud resources on Microsoft Azure and AWS and moved data onto them.</p></div></div>
-<h2 class="sec">Education</h2><div class="line"><div class="ld">2025 – 2027</div><div><b>Master's in Data Intelligence · ISEP, Paris</b><p>Machine learning, AI optimisation, statistical inference, time series, databases and big data.</p></div></div><div class="line"><div class="ld">2021 – 2025</div><div><b>B.Tech in Computer Science · Navrachana University, India</b><p>CGPA 8.13/10. Machine learning, computer vision, NLP, deep learning.</p></div></div>
-<h2 class="sec">Certifications</h2><div class="line c"><div><b>AWS Academy Cloud Foundations</b></div><a class="lnk" href="#" target="_blank" rel="noreferrer">View certificate ↗</a></div><div class="line c"><div><b>AWS Academy Machine Learning Foundations</b></div><a class="lnk" href="#" target="_blank" rel="noreferrer">View certificate ↗</a></div><div class="line c"><div><b>Certified Python Developer</b></div><a class="lnk" href="#" target="_blank" rel="noreferrer">View certificate ↗</a></div><div class="line c"><div><b>Cybersecurity Foundations (Tech Mahindra, Skill India Digital Hub)</b></div><a class="lnk" href="#" target="_blank" rel="noreferrer">View certificate ↗</a></div><div class="line c"><div><b>Introduction to Neural Networks</b></div><a class="lnk" href="#" target="_blank" rel="noreferrer">View certificate ↗</a></div><div class="line c"><div><b>Data Visualization</b></div><a class="lnk" href="#" target="_blank" rel="noreferrer">View certificate ↗</a></div>
-<h2 class="sec">Languages</h2><div class="line"><div class="ld">English</div><div>Fluent</div></div><div class="line"><div class="ld">French</div><div>A2</div></div><div class="line"><div class="ld">Gujarati · Hindi</div><div>Native</div></div>
-<div class="hire" id="contact"><div><h2>Get in touch</h2><p>Hiring for data science or ML? Let's talk.</p></div><div class="row" style="margin:0"><a class="btn" href="mailto:khushigajjar218@gmail.com">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/khushigajjar18" target="_blank" rel="noreferrer">LinkedIn</a><a class="btn alt" href="https://github.com/khushigajjar" target="_blank" rel="noreferrer">GitHub</a><a class="btn alt" href="CV_Khushi_Gajjar.pdf">Download CV</a></div></div></div></main>
-<footer><div class="wrap"><span>© <span id="y"></span> Khushi Gajjar</span><span>Paris, France</span></div></footer><script src="script.js"></script></body></html>
+
+  </div>
+
+
+  <div class="line">
+
+    <div class="ld">May – Jun 2024</div>
+
+    <div>
+      <b>Data Science &amp; ML Intern · BrainyBeam Technologies, India</b>
+
+      <p>
+        Cleaned and analysed 7,254 used-car listings, engineered
+        13 features and compared machine learning models for
+        price prediction. The project achieved an R² of 0.95
+        with a mean absolute error of 1.5 lakhs on the test data.
+      </p>
+    </div>
+
+  </div>
+
+
+  <div class="line">
+
+    <div class="ld">Jun – Jul 2023</div>
+
+    <div>
+      <b>Cloud Computing Intern · Academor, India</b>
+
+      <p>
+        Gained practical exposure to cloud computing concepts
+        and services through work with Microsoft Azure and AWS.
+      </p>
+    </div>
+
+  </div>
+
+
+  <!-- EDUCATION -->
+
+  <h2 class="sec">Education</h2>
+
+  <div class="line">
+
+    <div class="ld">Sep 2025 – Jun 2027</div>
+
+    <div>
+      <b>Master's in Data Intelligence · ISEP, Paris, France</b>
+
+      <p>
+        Focus areas include machine learning, AI optimisation,
+        statistical inference, time series analysis, databases
+        and big data.
+      </p>
+    </div>
+
+  </div>
+
+
+  <div class="line">
+
+    <div class="ld">Oct 2021 – May 2025</div>
+
+    <div>
+      <b>B.Tech in Computer Science · Navrachana University, India</b>
+
+      <p>
+        CGPA: 8.13/10. Studied computer science fundamentals,
+        programming, machine learning, deep learning and
+        related areas of artificial intelligence.
+      </p>
+    </div>
+
+  </div>
+
+
+  <!-- CERTIFICATIONS -->
+
+  <h2 class="sec">Certifications</h2>
+
+  <div class="line c">
+    <div><b>AWS Academy Cloud Foundations</b></div>
+  </div>
+
+  <div class="line c">
+    <div><b>AWS Academy Machine Learning Foundations</b></div>
+  </div>
+
+  <div class="line c">
+    <div><b>Certified Python Developer</b></div>
+  </div>
+
+  <div class="line c">
+    <div><b>Cybersecurity Foundations · Tech Mahindra, Skill India Digital Hub</b></div>
+  </div>
+
+  <div class="line c">
+    <div><b>Introduction to Neural Networks</b></div>
+  </div>
+
+  <div class="line c">
+    <div><b>Data Visualization</b></div>
+  </div>
+
+
+  <!-- LANGUAGES -->
+
+  <h2 class="sec">Languages</h2>
+
+  <div class="line">
+    <div class="ld">English</div>
+    <div>Fluent</div>
+  </div>
+
+  <div class="line">
+    <div class="ld">French</div>
+    <div>A2 · Currently improving</div>
+  </div>
+
+  <div class="line">
+    <div class="ld">Gujarati · Hindi</div>
+    <div>Native</div>
+  </div>
+
+
+  <!-- CONTACT -->
+
+  <div class="hire" id="contact">
+
+    <div>
+      <h2>Get in touch</h2>
+      <p>
+        Interested in working together or discussing an AI project?
+        I'd be happy to hear from you.
+      </p>
+      <p>
+        Available for a six-month AI Engineer internship from January 2027.
+      </p>
+    </div>
+
+    <div class="row" style="margin:0">
+
+      <a class="btn" href="mailto:khushigajjar218@gmail.com">
+        Email me
+      </a>
+
+      <a class="btn alt"
+         href="https://www.linkedin.com/in/khushigajjar18/"
+         target="_blank"
+         rel="noopener noreferrer">
+        LinkedIn
+      </a>
+
+      <a class="btn alt"
+         href="https://github.com/Khushigajjar"
+         target="_blank"
+         rel="noopener noreferrer">
+        GitHub
+      </a>
+
+      <a class="btn alt" href="CV_Khushi_Gajjar.pdf">
+        Download CV
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+</main>
+
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Khushi Gajjar</span>
+    <span>Paris, France</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

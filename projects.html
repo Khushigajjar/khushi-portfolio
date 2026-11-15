@@ -1,5 +1,634 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Projects | Khushi Gajjar</title><meta name="description" content="Khushi Gajjar, data science and AI student in Paris, building pipelines, RAG apps and edge vision systems."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
-<header><div class="wrap"><a class="brand" href="index.html"><span class="badge">KG</span>Khushi Gajjar</a><nav id="nav"><a href="index.html">Home</a><a href="work.html">Work</a><a href="projects.html" class="on">Projects</a><a href="writing.html">Writing</a><a href="about.html">About</a></nav><div class="tools"><button class="icon" id="theme" aria-label="Toggle dark mode"></button><a class="btn" href="about.html#contact">Contact</a><button class="icon menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button></div></div></header>
-<main><div class="wrap"><h1>Live demos</h1><p class="lede">Apps you can open and try.</p><div class="grid demo"><div class="card"><div class="viz">RAG</div><span class="cat">Live · LLM / RAG</span><h3>Bilingual Document Q&amp;A</h3><p>Upload a PDF, ask in French or English, and see the source page for each answer.</p><div class="tags"><span>Flask</span><span>ChromaDB</span><span>Docker</span></div><a href="https://huggingface.co/spaces" target="_blank" rel="noreferrer" style="color:var(--blue);font-weight:600">Launch ↗</a></div></div>
-<p class="lede" style="font-size:15px;margin-top:30px">More demos will be added here.</p></div></main>
-<footer><div class="wrap"><span>© <span id="y"></span> Khushi Gajjar</span><span>Paris, France</span></div></footer><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projects | Khushi Gajjar</title>
+  <meta name="description" content="Technical projects in generative AI, NLP, computer vision, machine learning and data engineering by Khushi Gajjar.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <div class="wrap">
+
+    <a class="brand" href="index.html">
+      <span class="badge">KG</span>
+      Khushi Gajjar
+    </a>
+
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html" class="on">Projects</a>
+      <a href="writing.html">Writing</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <div class="tools">
+      <button class="icon" id="theme" aria-label="Toggle dark mode"></button>
+      <a class="btn" href="about.html#contact">Contact</a>
+      <button class="icon menu" id="menu"
+        aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="project-intro">
+    <p class="cat">SELECTED PROJECTS</p>
+
+    <h1>Things I've built.</h1>
+
+    <p>
+      A selection of projects across Generative AI, machine learning,
+      computer vision and data engineering. Each project explores
+      a technical problem through implementation, experimentation
+      and practical application.
+    </p>
+
+    <div class="project-count">
+      <span>05</span> PROJECT AREAS
+    </div>
+  </section>
+
+  <section class="project-list">
+
+    <!-- 01: BILINGUAL RAG -->
+    <details class="project-item" id="bilingual-rag">
+      <summary>
+        <span class="project-number">01</span>
+
+        <div class="project-heading">
+          <p class="project-category">GENERATIVE AI · NLP · INFORMATION RETRIEVAL</p>
+
+          <h2>Bilingual RAG Assistant</h2>
+
+          <p class="project-short">
+            Making French municipal information accessible through
+            English questions, with document-grounded answers and citations.
+          </p>
+        </div>
+
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+
+        <div class="project-gallery">
+          <img
+            src="assets/images/rag-chatbot.png"
+            alt="Interface of the bilingual municipal information chatbot"
+            loading="lazy"
+          >
+
+          <img
+            src="assets/images/rag-output.png"
+            alt="Chatbot response showing retrieved document sources and page citations"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="project-detail-grid">
+          <div>
+            <h3>The problem</h3>
+
+            <p>
+              Municipal information is often spread across French
+              webpages and PDF documents. Finding a specific answer
+              can be difficult for people who are not comfortable
+              navigating French-language content.
+            </p>
+
+            <h3>My approach</h3>
+
+            <p>
+              I built a bilingual retrieval-augmented generation
+              application. Users can ask questions in English about
+              French municipal information. The system retrieves
+              relevant content before generating an answer.
+            </p>
+
+            <h3>Implementation</h3>
+
+            <ul>
+              <li>Collected and prepared content from a French municipal website.</li>
+              <li>Multilingual embeddings using the Sentence-Transformers model.</li>
+              <li>ChromaDB for vector storage and semantic retrieval.</li>
+              <li>PDF upload and document-level filtering.</li>
+              <li>Page-level source citations for retrieved PDF content.</li>
+              <li>Ollama for local LLM-based answer generation.</li>
+              <li>Flask API endpoints and Docker packaging.</li>
+            </ul>
+
+            <h3>What I learned</h3>
+
+            <p>
+              Connecting document processing, multilingual embeddings,
+              vector search, local LLM inference and backend APIs
+              into one working RAG application.
+            </p>
+          </div>
+
+          <aside class="project-side">
+            <h3>Technical stack</h3>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>RAG</span>
+              <span>Sentence-Transformers</span>
+              <span>ChromaDB</span>
+              <span>Hugging Face</span>
+              <span>Ollama</span>
+              <span>Flask</span>
+              <span>Docker</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://huggingface.co/spaces/k218/issy-chatbot"
+                 target="_blank" rel="noopener noreferrer">
+                Try the live demo ↗
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </details>
+
+
+    <!-- 02: AEROGUARD -->
+    <details class="project-item" id="aeroguard">
+      <summary>
+        <span class="project-number">02</span>
+
+        <div class="project-heading">
+          <p class="project-category">COMPUTER VISION · DEEP LEARNING · EDGE AI</p>
+
+          <h2>AeroGuard – Wildlife Detection System</h2>
+
+          <p class="project-short">
+            A computer vision-based wildlife monitoring system combining
+            RGB and thermal detection with automated alerts.
+          </p>
+        </div>
+
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+
+        <div class="project-gallery">
+          <img
+            src="assets/images/daylight_elephant.jpg"
+            alt="Daylight RGB wildlife image with elephant detection"
+            loading="lazy"
+          >
+
+          <img
+            src="assets/images/daylight_elephant2.jpeg"
+            alt="Second example of daylight wildlife object detection"
+            loading="lazy"
+          >
+
+          <img
+            src="assets/images/daylight_fire.jpg"
+            alt="Daylight image showing the project's fire detection example"
+            loading="lazy"
+          >
+
+          <img
+            src="assets/images/twilio.jpeg"
+            alt="SMS notification generated through the Twilio alert system"
+            loading="lazy"
+          >
+
+          <img
+            src="assets/images/raspberry_pi_setup.jpg"
+            alt="Raspberry Pi 4 hardware setup for the AeroGuard project"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="project-detail-grid">
+          <div>
+            <h3>The problem</h3>
+
+            <p>
+              Monitoring remote wildlife areas can be challenging.
+              This project explores how computer vision and edge
+              devices can support automated detection and alerting.
+            </p>
+
+            <h3>My approach</h3>
+
+            <p>
+              I developed two YOLO-based detection workflows:
+              one for daylight RGB imagery and another for aerial
+              thermal infrared imagery. The models were trained
+              using real and synthetic data.
+            </p>
+
+            <h3>Implementation</h3>
+
+            <ul>
+              <li>YOLO-based object detection using PyTorch.</li>
+              <li>Separate RGB and thermal detection workflows.</li>
+              <li>Real and synthetic training data.</li>
+              <li>OpenCV integration for image processing.</li>
+              <li>Raspberry Pi 4 integration for edge deployment.</li>
+              <li>Flask-based alert service.</li>
+              <li>Twilio SMS notifications for relevant detections.</li>
+            </ul>
+
+            <h3>Evaluation</h3>
+
+            <p>
+              The models were evaluated using object-detection
+              metrics. Performance should be interpreted in the
+              context of the corresponding model, dataset and
+              evaluation split.
+            </p>
+          </div>
+
+          <aside class="project-side">
+            <h3>Technical stack</h3>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>YOLO</span>
+              <span>PyTorch</span>
+              <span>OpenCV</span>
+              <span>Raspberry Pi 4</span>
+              <span>Flask</span>
+              <span>Twilio</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Khushigajjar/AeroGuard-Poaching-Prevention-Alert-System"
+                 target="_blank" rel="noopener noreferrer">
+                View on GitHub ↗
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </details>
+
+
+    <!-- 03: WATER-ENERGY NEXUS -->
+    <details class="project-item" id="water-energy">
+      <summary>
+        <span class="project-number">03</span>
+
+        <div class="project-heading">
+          <p class="project-category">BIG DATA · DATA ENGINEERING</p>
+
+          <h2>Water-Energy Nexus</h2>
+
+          <p class="project-short">
+            An hourly data pipeline exploring electricity carbon intensity
+            and river-flow conditions across selected French locations.
+          </p>
+        </div>
+
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+
+        <div class="project-gallery">
+          <img
+            src="assets/images/water-Airflow_DAG.png"
+            alt="Apache Airflow DAG showing the Water-Energy Nexus data pipeline"
+            loading="lazy"
+          >
+
+          <img
+            src="assets/images/water-architecture.png"
+            alt="Architecture diagram of the Water-Energy Nexus data lake"
+            loading="lazy"
+          >
+
+          <img
+            src="assets/images/water-kibana-dashboard.png"
+            alt="Kibana dashboard visualising electricity and hydrological indicators"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="project-detail-grid">
+          <div>
+            <h3>The problem</h3>
+
+            <p>
+              Electricity carbon intensity is only one indicator
+              relevant to the environmental impact of data centres.
+              Water-related conditions also deserve consideration.
+            </p>
+
+            <h3>My approach</h3>
+
+            <p>
+              I developed a data pipeline that collects electricity
+              and hydrological data from two APIs. It processes the
+              data into structured indicators and makes the results
+              available for visualisation.
+            </p>
+
+            <h3>Implementation</h3>
+
+            <ul>
+              <li>Electricity Maps API for electricity carbon intensity.</li>
+              <li>Hub'Eau API for river-flow measurements.</li>
+              <li>Seven-task Apache Airflow workflow.</li>
+              <li>Four-layer data lake: Raw, Formatted, Usage and Exposition.</li>
+              <li>Apache Spark processing and Parquet storage.</li>
+              <li>Elasticsearch indexing and Kibana dashboards.</li>
+              <li>Docker Compose for the project environment.</li>
+            </ul>
+
+            <h3>Data interpretation</h3>
+
+            <p>
+              River flow is used as a proxy indicator for hydrological
+              conditions. It is not a direct measurement of local
+              water availability, data-centre water consumption
+              or the suitability of a data-centre site.
+            </p>
+          </div>
+
+          <aside class="project-side">
+            <h3>Technical stack</h3>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>Apache Airflow</span>
+              <span>Apache Spark</span>
+              <span>Parquet</span>
+              <span>Docker</span>
+              <span>Elasticsearch</span>
+              <span>Kibana</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Khushigajjar/Big_Data_Project"
+                 target="_blank" rel="noopener noreferrer">
+                View on GitHub ↗
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </details>
+
+
+    <!-- 04: HERMES -->
+    <details class="project-item" id="hermes">
+      <summary>
+        <span class="project-number">04</span>
+
+        <div class="project-heading">
+          <p class="project-category">LLMs · NLP · HUMAN-IN-THE-LOOP</p>
+
+          <h2>HERMES – FALC Text Simplification</h2>
+
+          <p class="project-short">
+            Exploring how LLMs can simplify French texts into
+            accessible language while following FALC guidelines
+            and preserving meaning.
+          </p>
+        </div>
+
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+
+        <div class="project-detail-grid">
+          <div>
+            <h3>The problem</h3>
+
+            <p>
+              FALC (Facile à Lire et à Comprendre) aims to make
+              information easier to read and understand. General-purpose
+              LLMs can simplify text, but their output does not
+              automatically follow all FALC recommendations.
+            </p>
+
+            <h3>My approach</h3>
+
+            <p>
+              As part of an academic project at ISEP, I am exploring
+              a controlled simplification pipeline that combines
+              LLM generation, explicit FALC rules, retrieved examples
+              and human feedback.
+            </p>
+
+            <h3>Implementation</h3>
+
+            <ul>
+              <li>A structured rulebook based on FALC recommendations.</li>
+              <li>57 criteria organised by how they can be checked.</li>
+              <li>Python checker for automatically detectable rules.</li>
+              <li>LLM-based text simplification and validation workflow.</li>
+              <li>Retrieval of manually validated simplification examples.</li>
+              <li>Human-in-the-loop corrections and validated text pairs.</li>
+            </ul>
+
+            <h3>Current evaluation</h3>
+
+            <p>
+              The project includes a manually validated collection
+              of 882 standard/FALC text pairs. I am using these
+              examples to explore retrieval and evaluate the
+              simplification workflow.
+            </p>
+
+            <p>
+              This is an ongoing academic project. The system
+              and evaluation are still being developed.
+            </p>
+          </div>
+
+          <aside class="project-side">
+            <h3>Technical stack</h3>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>NLP</span>
+              <span>LLMs</span>
+              <span>RAG</span>
+              <span>spaCy</span>
+              <span>Ollama</span>
+              <span>Streamlit</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Khushigajjar/hermes_falc"
+                 target="_blank" rel="noopener noreferrer">
+                View on GitHub ↗
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </details>
+
+
+    <!-- 05: APPLIED MACHINE LEARNING -->
+    <details class="project-item" id="applied-ml">
+      <summary>
+        <span class="project-number">05</span>
+
+        <div class="project-heading">
+          <p class="project-category">APPLIED MACHINE LEARNING · MODEL DEVELOPMENT</p>
+
+          <h2>Applied Machine Learning Projects</h2>
+
+          <p class="project-short">
+            Three practical projects covering resume ranking,
+            cricket score prediction and used-car price estimation.
+          </p>
+        </div>
+
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+
+        <div class="ml-project">
+          <h3>01. Resume Ranking System</h3>
+
+          <p>
+            Developed a Streamlit application that extracts candidate
+            information from PDF resumes and ZIP collections, then
+            ranks profiles against job-related keywords.
+          </p>
+
+          <ul>
+            <li>PDF resume processing and contact information extraction.</li>
+            <li>spaCy text processing and lemmatisation.</li>
+            <li>Keyword overlap scoring.</li>
+            <li>TF-IDF unigram and bigram cosine similarity.</li>
+            <li>Weighted scoring: 70% keyword overlap and 30% TF-IDF similarity.</li>
+          </ul>
+        </div>
+
+        <div class="ml-project">
+          <h3>02. T20 Next-Over Prediction</h3>
+
+          <p>
+            Developed a cricket data preparation and prediction
+            workflow using more than 10,500 over-level records.
+          </p>
+
+          <ul>
+            <li>Data collection using Selenium.</li>
+            <li>Data cleaning and preparation with Python.</li>
+            <li>Parquet storage for processed data.</li>
+            <li>Regression model comparison.</li>
+            <li>Experiment tracking with MLflow.</li>
+          </ul>
+        </div>
+
+        <div class="ml-project">
+          <h3>03. Used-Car Price Prediction</h3>
+
+          <p>
+            Developed price estimation models using a dataset of
+            7,254 used-car records and 13 features.
+          </p>
+
+          <ul>
+            <li>Data exploration and preprocessing.</li>
+            <li>Feature preparation for regression.</li>
+            <li>K-Nearest Neighbours and Random Forest models.</li>
+            <li>Model evaluation and comparison.</li>
+          </ul>
+        </div>
+
+        <aside class="project-side">
+          <h3>Technical stack</h3>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>scikit-learn</span>
+            <span>spaCy</span>
+            <span>TF-IDF</span>
+            <span>Streamlit</span>
+            <span>Selenium</span>
+            <span>MLflow</span>
+          </div>
+        </aside>
+
+      </div>
+    </details>
+
+  </section>
+
+  <section class="hire">
+    <div>
+      <h2>Interested in working together?</h2>
+
+      <p>
+        I'm seeking a six-month end-of-studies AI Engineer internship
+        starting January 2027.
+      </p>
+    </div>
+
+    <a class="btn" href="mailto:khushigajjar218@gmail.com">
+      Get in touch ↗
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Khushi Gajjar</span>
+    <span>Paris, France</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+  // Keep one project expanded at a time.
+  const projectItems = document.querySelectorAll(".project-item");
+
+  projectItems.forEach((item) => {
+    item.addEventListener("toggle", () => {
+      if (item.open) {
+        projectItems.forEach((other) => {
+          if (other !== item) {
+            other.open = false;
+          }
+        });
+      }
+    });
+  });
+
+  // Open the relevant project when arriving through a project anchor.
+  function openLinkedProject() {
+    const project = document.querySelector(window.location.hash);
+
+    if (project && project.classList.contains("project-item")) {
+      project.open = true;
+    }
+  }
+
+  openLinkedProject();
+  window.addEventListener("hashchange", openLinkedProject);
+</script>
+
+</body>
+</html>

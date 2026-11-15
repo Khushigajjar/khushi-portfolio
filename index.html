@@ -1,17 +1,354 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home | Khushi Gajjar</title><meta name="description" content="Khushi Gajjar, data science and AI student in Paris, building pipelines, RAG apps and edge vision systems."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
-<header><div class="wrap"><a class="brand" href="index.html"><span class="badge">KG</span>Khushi Gajjar</a><nav id="nav"><a href="index.html" class="on">Home</a><a href="work.html">Work</a><a href="projects.html">Projects</a><a href="writing.html">Writing</a><a href="about.html">About</a></nav><div class="tools"><button class="icon" id="theme" aria-label="Toggle dark mode"></button><a class="btn" href="about.html#contact">Contact</a><button class="icon menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button></div></div></header>
-<main><div class="wrap"><span class="avail">Available from January 2027 · 6-month internship</span>
-<h1>Data science that works<br>beyond the notebook.</h1>
-<p class="lede">I'm a Data Intelligence student at ISEP Paris. I like problems where the data is messy and the answer isn't obvious, and I build pipelines, language tools and vision systems that people can actually use.</p>
-<div class="row"><a class="btn" href="work.html">See my work</a><a class="btn alt" href="CV_Khushi_Gajjar.pdf">Download CV</a></div>
-<div class="head"><h2>What I do</h2><a href="about.html">Experience →</a></div>
-<div class="grid">
-<div class="card"><h3>Data pipelines</h3><p>Pulling data from public APIs, processing it at scale and putting it on dashboards people can read.</p><div class="tags"><span>Airflow</span><span>Spark</span><span>Docker</span><span>Elasticsearch</span><span>Kibana</span></div></div>
-<div class="card"><h3>Language AI</h3><p>Question answering over real documents, with the source and page shown so answers can be checked.</p><div class="tags"><span>RAG</span><span>ChromaDB</span><span>Ollama</span><span>LangChain</span><span>spaCy</span></div></div>
-<div class="card"><h3>ML and vision</h3><p>Models trained on messy data and tested on held-out data, including detection running on small devices.</p><div class="tags"><span>PyTorch</span><span>scikit-learn</span><span>YOLO</span><span>OpenCV</span><span>SQL</span></div></div></div><div class="head"><h2>Live demos</h2><a href="projects.html">All demos →</a></div>
-<div class="grid"><div class="card"><div class="viz">RAG</div><span class="cat">Live · LLM / RAG</span><h3>Bilingual Document Q&amp;A</h3><p>Upload a PDF, ask in French or English, and see the source page for each answer.</p><div class="tags"><span>Flask</span><span>ChromaDB</span><span>Docker</span></div><a href="https://huggingface.co/spaces" target="_blank" rel="noreferrer" style="color:var(--blue);font-weight:600">Launch ↗</a></div></div>
-<div class="head"><h2>Ongoing work</h2><a href="work.html">Past work →</a></div>
-<div class="grid"><div class="card"><span class="cat">In progress · NLP</span><h3>HERMES: French text simplification</h3><p>My final-year project at ISEP. I'm using language models and retrieval to make French texts easier to read.</p><div class="tags"><span>LLM</span><span>RAG</span><span>French NLP</span></div></div>
-<div class="card"><span class="cat">In progress · Mobile</span><h3>Festival de la Culture app</h3><p>A Flutter and Firebase app built with a team of 5. It is live on Google Play and the App Store with 1,000+ downloads, and I keep improving it as a volunteer developer.</p><div class="tags"><span>Flutter</span><span>Firebase</span></div></div></div>
-<div class="hire"><div><h2>Are you hiring for Data Science or ML?</h2><p>Let's connect. I'm available from February 2027 for a 6-month internship.</p></div><a class="mail" href="mailto:khushigajjar218@gmail.com">✉ khushigajjar218@gmail.com</a></div></div></main>
-<footer><div class="wrap"><span>© <span id="y"></span> Khushi Gajjar</span><span>Paris, France</span></div></footer><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>AI Engineer Intern | Khushi Gajjar</title>
+
+  <meta name="description" content="Khushi Gajjar is a Data Intelligence master's student at ISEP Paris, building RAG applications, machine learning systems, computer vision projects and data pipelines. Seeking a 6-month AI Engineer internship from January 2027.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <div class="wrap">
+
+    <a class="brand" href="index.html">
+      <span class="badge">KG</span>
+      Khushi Gajjar
+    </a>
+
+    <nav id="nav">
+      <a href="index.html" class="on">Home</a>
+      <a href="work.html">Work</a>
+      <a href="projects.html">Projects</a>
+      <a href="writing.html">Writing</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <div class="tools">
+      <button class="icon" id="theme" aria-label="Toggle dark mode"></button>
+
+      <a class="btn" href="about.html#contact">Contact</a>
+
+      <button class="icon menu" id="menu"
+        aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+
+  <!-- HERO SECTION -->
+
+  <span class="avail">
+    Available from January 2027 · 6-month internship
+  </span>
+
+  <h1>
+    AI Engineer building<br>
+    beyond the notebook.
+  </h1>
+
+  <p class="lede">
+    I'm a Master's student in Data Intelligence at ISEP Paris.
+    I build practical AI applications, from document question-answering
+    systems and language tools to computer vision models and data pipelines.
+  </p>
+
+  <div class="row">
+    <a class="btn" href="work.html">See my work</a>
+
+    <a class="btn alt" href="CV_Khushi_Gajjar.pdf"
+       target="_blank" rel="noopener">
+      Download CV
+    </a>
+  </div>
+
+
+  <!-- WHAT I DO -->
+
+  <div class="head">
+    <h2>What I do</h2>
+    <a href="about.html">Experience →</a>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Data pipelines</h3>
+
+      <p>
+        Building automated workflows, from API ingestion and
+        distributed processing to searchable storage and dashboards.
+      </p>
+
+      <div class="tags">
+        <span>Airflow</span>
+        <span>Spark</span>
+        <span>Docker</span>
+        <span>Elasticsearch</span>
+        <span>Kibana</span>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <h3>Language AI</h3>
+
+      <p>
+        Developing document question-answering systems with
+        multilingual retrieval, source-grounded answers and
+        page-level citations.
+      </p>
+
+      <div class="tags">
+        <span>RAG</span>
+        <span>ChromaDB</span>
+        <span>Ollama</span>
+        <span>Phi-3</span>
+        <span>spaCy</span>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <h3>Machine learning &amp; vision</h3>
+
+      <p>
+        Training and evaluating machine learning and object-detection
+        models, including computer vision prototypes for small devices.
+      </p>
+
+      <div class="tags">
+        <span>PyTorch</span>
+        <span>scikit-learn</span>
+        <span>YOLOv5</span>
+        <span>OpenCV</span>
+        <span>SQL</span>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- FEATURED PROJECTS -->
+
+  <div class="head">
+    <h2>Featured projects</h2>
+    <a href="projects.html">All projects →</a>
+  </div>
+
+  <div class="grid">
+
+    <!-- RAG CHATBOT -->
+
+    <div class="card">
+
+      <div class="viz">RAG</div>
+
+      <span class="cat">Live demo · Generative AI</span>
+
+      <h3>Bilingual Document Q&amp;A</h3>
+
+      <p>
+        A bilingual document assistant for French municipal content
+        and uploaded PDFs, with document-level retrieval and
+        page-level citations.
+      </p>
+
+      <div class="tags">
+        <span>ChromaDB</span>
+        <span>Ollama</span>
+        <span>Flask</span>
+        <span>Docker</span>
+      </div>
+
+      <a href="https://huggingface.co/spaces/k218/issy-chatbot"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="color:var(--blue);font-weight:600">
+        Launch demo ↗
+      </a>
+
+    </div>
+
+
+    <!-- AEROGUARD -->
+
+    <div class="card">
+
+      <div class="viz">YOLOv5</div>
+
+      <span class="cat">Computer vision · Edge prototype</span>
+
+      <h3>AeroGuard</h3>
+
+      <p>
+        A wildlife-surveillance prototype combining daylight RGB
+        and aerial thermal-infrared object detectors with SMS alerts.
+      </p>
+
+      <div class="tags">
+        <span>PyTorch</span>
+        <span>YOLOv5</span>
+        <span>Flask</span>
+        <span>Twilio</span>
+        <span>Raspberry Pi</span>
+      </div>
+
+      <a href="https://github.com/Khushigajjar/AeroGuard-Poaching-Prevention-Alert-System"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="color:var(--blue);font-weight:600">
+        View project ↗
+      </a>
+
+    </div>
+
+
+    <!-- WATER ENERGY PROJECT -->
+
+    <div class="card">
+
+      <div class="viz">DATA</div>
+
+      <span class="cat">Data engineering · Pipeline</span>
+
+      <h3>Water-Energy Nexus</h3>
+
+      <p>
+        An automated pipeline that ingests water and electricity data,
+        processes it with Spark and makes it available for dashboards.
+      </p>
+
+      <div class="tags">
+        <span>Airflow</span>
+        <span>Spark</span>
+        <span>Docker</span>
+        <span>Elasticsearch</span>
+        <span>Kibana</span>
+      </div>
+
+      <a href="https://github.com/Khushigajjar/Big_Data_Project"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="color:var(--blue);font-weight:600">
+        View project ↗
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <!-- ONGOING WORK -->
+
+  <div class="head">
+    <h2>Ongoing work</h2>
+    <a href="work.html">More about my work →</a>
+  </div>
+
+  <div class="grid">
+
+    <!-- HERMES -->
+
+    <div class="card">
+
+      <span class="cat">In progress · NLP</span>
+
+      <h3>HERMES: French text simplification</h3>
+
+      <p>
+        My ISEP project uses language models and FALC guidelines
+        to simplify French text. I have implemented an automated
+        rule checker and a human-validated dataset, and am exploring
+        retrieval-augmented examples and feedback-driven improvements.
+      </p>
+
+      <div class="tags">
+        <span>LLMs</span>
+        <span>RAG</span>
+        <span>French NLP</span>
+        <span>Evaluation</span>
+      </div>
+
+    </div>
+
+
+    <!-- FESTIVAL APP -->
+
+    <div class="card">
+
+      <span class="cat">Volunteer development · Mobile</span>
+
+      <h3>Festival de la Culture app</h3>
+
+      <p>
+        Contributed to a Flutter and Firebase festival app with a
+        team of five. The app has reached more than 1,000 downloads
+        across Google Play and the App Store.
+      </p>
+
+      <div class="tags">
+        <span>Flutter</span>
+        <span>Firebase</span>
+        <span>GitHub Actions</span>
+        <span>Testing</span>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- CONTACT / HIRING -->
+
+  <div class="hire">
+
+    <div>
+      <h2>Looking for an AI Engineer intern?</h2>
+
+      <p>
+        I'm seeking a 6-month end-of-studies internship in AI Engineering
+        from January 2027, with a focus on Generative AI, RAG and
+        applied machine learning.
+      </p>
+    </div>
+
+    <a class="mail" href="mailto:khushigajjar218@gmail.com">
+      ✉ khushigajjar218@gmail.com
+    </a>
+
+  </div>
+
+</div>
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Khushi Gajjar</span>
+    <span>Paris, France</span>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
