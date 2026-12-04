@@ -56,7 +56,7 @@
     </p>
 
     <div class="project-count">
-      <span>05</span> PROJECT AREAS
+      <span>08</span> PROJECT AREAS
     </div>
   </section>
 
@@ -73,8 +73,9 @@
           <h2>Bilingual RAG Assistant</h2>
 
           <p class="project-short">
-            Making French municipal information accessible through
-            English questions, with document-grounded answers and citations.
+            French municipal information can be hard to navigate for English-speaking
+            residents. I built a bilingual assistant that answers English questions and cites
+            the source pages so residents can verify the answers.
           </p>
         </div>
 
@@ -108,7 +109,13 @@
               navigating French-language content.
             </p>
 
-            <h3>My approach</h3>
+            <h3>Outcome and evaluation</h3>
+            <p>
+              The live demo returns answers with links to the source material, including
+              page-level citations for PDFs, so users can check what supports each answer.
+            </p>
+
+            <h3>Technical approach</h3>
 
             <p>
               I built a bilingual retrieval-augmented generation
@@ -129,13 +136,6 @@
               <li>Flask API endpoints and Docker packaging.</li>
             </ul>
 
-            <h3>What I learned</h3>
-
-            <p>
-              Connecting document processing, multilingual embeddings,
-              vector search, local LLM inference and backend APIs
-              into one working RAG application.
-            </p>
           </div>
 
           <aside class="project-side">
@@ -175,8 +175,9 @@
           <h2>AeroGuard – Wildlife Detection System</h2>
 
           <p class="project-short">
-            A computer vision-based wildlife monitoring system combining
-            RGB and thermal detection with automated alerts.
+            Wildlife teams need to spot activity in remote areas during the day and at night.
+            I prototyped automated SMS alerts using separate daylight and thermal detection
+            models.
           </p>
         </div>
 
@@ -227,7 +228,13 @@
               devices can support automated detection and alerting.
             </p>
 
-            <h3>My approach</h3>
+            <h3>Outcome and evaluation</h3>
+            <p>
+              The prototype connected daylight and thermal detection to SMS alerts. Model
+              evaluation used object-detection metrics on the respective dataset splits.
+            </p>
+
+            <h3>Technical approach</h3>
 
             <p>
               I developed two YOLO-based detection workflows:
@@ -248,14 +255,6 @@
               <li>Twilio SMS notifications for relevant detections.</li>
             </ul>
 
-            <h3>Evaluation</h3>
-
-            <p>
-              The models were evaluated using object-detection
-              metrics. Performance should be interpreted in the
-              context of the corresponding model, dataset and
-              evaluation split.
-            </p>
           </div>
 
           <aside class="project-side">
@@ -294,8 +293,9 @@
           <h2>Water-Energy Nexus</h2>
 
           <p class="project-short">
-            An hourly data pipeline exploring electricity carbon intensity
-            and river-flow conditions across selected French locations.
+            Data-centre planners need visibility into both electricity emissions and local
+            water conditions. I built a dashboard that brings two public data sources together
+            with hourly updates.
           </p>
         </div>
 
@@ -334,7 +334,14 @@
               Water-related conditions also deserve consideration.
             </p>
 
-            <h3>My approach</h3>
+            <h3>Outcome and evaluation</h3>
+            <p>
+              The pipeline delivered hourly electricity carbon intensity and river-flow
+              indicators to Kibana from two APIs. River flow is a proxy for hydrological
+              conditions, with no direct measurement of data-centre water use.
+            </p>
+
+            <h3>Technical approach</h3>
 
             <p>
               I developed a data pipeline that collects electricity
@@ -355,14 +362,6 @@
               <li>Docker Compose for the project environment.</li>
             </ul>
 
-            <h3>Data interpretation</h3>
-
-            <p>
-              River flow is used as a proxy indicator for hydrological
-              conditions. It is not a direct measurement of local
-              water availability, data-centre water consumption
-              or the suitability of a data-centre site.
-            </p>
           </div>
 
           <aside class="project-side">
@@ -401,9 +400,9 @@
           <h2>HERMES – FALC Text Simplification</h2>
 
           <p class="project-short">
-            Exploring how LLMs can simplify French texts into
-            accessible language while following FALC guidelines
-            and preserving meaning.
+            Complex French administrative text can be difficult to understand. I built an
+            academic simplification workflow that uses 57 FALC criteria and a collection of
+            882 validated text pairs for retrieval and evaluation.
           </p>
         </div>
 
@@ -423,7 +422,14 @@
               automatically follow all FALC recommendations.
             </p>
 
-            <h3>My approach</h3>
+            <h3>Outcome and evaluation</h3>
+            <p>
+              I organised 57 FALC criteria by how they can be checked and used a
+              collection of 882 manually validated French text pairs to explore retrieval
+              and evaluate simplification. Evaluation is ongoing.
+            </p>
+
+            <h3>Technical approach</h3>
 
             <p>
               As part of an academic project at ISEP, I am exploring
@@ -443,19 +449,6 @@
               <li>Human-in-the-loop corrections and validated text pairs.</li>
             </ul>
 
-            <h3>Current evaluation</h3>
-
-            <p>
-              The project includes a manually validated collection
-              of 882 standard/FALC text pairs. I am using these
-              examples to explore retrieval and evaluate the
-              simplification workflow.
-            </p>
-
-            <p>
-              This is an ongoing academic project. The system
-              and evaluation are still being developed.
-            </p>
           </div>
 
           <aside class="project-side">
@@ -483,10 +476,270 @@
     </details>
 
 
-    <!-- 05: APPLIED MACHINE LEARNING -->
-    <details class="project-item" id="applied-ml">
+    <!-- 05: RESUME RANKING LAB -->
+    <details class="project-item" id="resume-ranking-lab">
       <summary>
         <span class="project-number">05</span>
+
+        <div class="project-heading">
+          <p class="project-category">NLP · INFORMATION RETRIEVAL · MODEL EVALUATION</p>
+          <h2>Resume Ranking Lab</h2>
+          <p class="project-short">
+            Recruiters need to shortlist r?sum?s and verify why they match a role. A hybrid
+            keyword and semantic search scored 0.953 mean nDCG@5 across eight job profiles and
+            surfaced page-level evidence for review.
+          </p>
+        </div>
+
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+        <div class="project-detail-grid">
+          <div>
+            <h3>The problem</h3>
+            <p>
+              Recruiters need to review many r?sum?s against the same requirements and
+              verify the evidence behind each match.
+            </p>
+
+            <h3>Benchmark results</h3>
+            <p>
+              I compared eight configurations on 20 unique résumés and eight job
+              profiles, using 160 graded résumé–job pairs. The 25% BM25 and 75%
+              MiniLM hybrid led the benchmark at <strong>0.953 mean nDCG@5</strong>,
+              a measure of how well the top five are ordered by relevance. The
+              keyword and TF-IDF baseline scored 0.925.
+            </p>
+            <p>
+              Reranking improved MiniLM from 0.929 to 0.942 mean nDCG@5 in a
+              paired run, while mean runtime rose from 7.27 to 11.97 seconds per
+              job. Each profile had only one or two résumés graded as meeting
+              both required qualifications, and the grades came from one
+              AI-assisted review pass. In a separate sensitivity check, masking
+              detected names moved some résumés by up to six positions.
+            </p>
+
+            <h3>From PDF to evidence</h3>
+            <p>
+              I built a workflow that accepts PDFs or ZIP bundles, extracts text
+              by page, and can use OCR for scanned pages. For each required or
+              preferred qualification, reviewers can inspect the supporting
+              excerpt, open its source page, and see where evidence is missing.
+              An optional local Qwen model helps review excerpts and exports a
+              structured JSON review for human verification.
+            </p>
+
+            <h3>Retrieval and reranking</h3>
+            <p>
+              The app compares keyword and TF-IDF baselines, BM25, and sentence
+              embeddings from MiniLM, BGE-base, and E5-base. FAISS supports vector
+              search. An optional cross-encoder scores the top 10 results against
+              the job requirements and preserves the retrieval order below the
+              shortlist.
+            </p>
+          </div>
+
+          <aside class="project-side">
+            <h3>Technical stack</h3>
+            <div class="tags">
+              <span>Python</span>
+              <span>Streamlit</span>
+              <span>pypdf</span>
+              <span>Tesseract</span>
+              <span>BM25</span>
+              <span>Sentence Transformers</span>
+              <span>FAISS</span>
+              <span>Qwen</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Khushigajjar/ai_screening"
+                 target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+              <a href="https://github.com/Khushigajjar/ai_screening#app-screenshots"
+                 target="_blank" rel="noopener noreferrer">See app screenshots</a>
+              <a href="https://github.com/Khushigajjar/ai_screening/blob/main/docs/research-report.md"
+                 target="_blank" rel="noopener noreferrer">Read the research report</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </details>
+
+    <!-- 06: NEXATEL -->
+    <details class="project-item" id="nexatel">
+      <summary>
+        <span class="project-number">06</span>
+
+        <div class="project-heading">
+          <p class="project-category">AGENTIC AI · CUSTOMER SUPPORT · WORKFLOW AUTOMATION</p>
+          <h2>NexaTel – Telecom Support Ticket Triage</h2>
+          <p class="project-short">
+            Telecom support teams need to diagnose issues before recommending a fix. An
+            evidence-driven planner completed four of four simulated investigations, with
+            separate reviewer approval for replies and account changes.
+          </p>
+        </div>
+
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+        <div class="project-gallery">
+          <img src="assets/images/nexatel-intake.png"
+               alt="NexaTel intake form for written tickets and call transcripts"
+               loading="lazy">
+          <img src="assets/images/nexatel-outage-review.png"
+               alt="Review queue showing a simulated broadband outage and an incident link pending approval"
+               loading="lazy">
+        </div>
+
+        <div class="project-detail-grid">
+          <div>
+            <h3>The problem</h3>
+            <p>
+              Telecom support teams need to connect customer reports with service records
+              and policies before they can diagnose an issue and propose a fix.
+            </p>
+
+            <h3>Evaluation</h3>
+            <p>
+              Thirteen Docker integration tests passed. In a four-case synthetic
+              comparison, the planner completed <strong>4 of 4</strong> investigations
+              and the rules workflow completed <strong>3 of 4</strong>. On a separate
+              32-case synthetic holdout, rules led category classification at
+              <strong>0.750 macro-F1</strong>, while TF-IDF with logistic regression
+              led urgency classification at <strong>0.720 macro-F1</strong>.
+            </p>
+
+            <h3>From classification to investigation</h3>
+            <p>
+              I extended a FastAPI ticket classifier into a support workflow for
+              a fictional telecom provider. A Redis/RQ worker verifies the customer,
+              classifies the request, checks simulated service records, and retrieves
+              relevant policies. The review queue shows the tool steps, supporting
+              evidence, and an editable reply.
+            </p>
+
+            <h3>How the agent chooses what to check</h3>
+            <p>
+              The optional planner chooses its next read-only tool based on the
+              evidence so far. In one broadband case, it ran a line test after the
+              regional outage check found no incident. The workflow limits read
+              attempts and sends cases with insufficient evidence to manual review.
+            </p>
+
+            <h3>Human approval and reliability</h3>
+            <p>
+              Reviewers decide on the reply and any proposed account action separately.
+              The workflow verifies and records approved simulated changes. External
+              ticket IDs help prevent duplicate cases, and an action ledger guards
+              against repeated billing adjustments and SIM activations.
+            </p>
+          </div>
+
+          <aside class="project-side">
+            <h3>Technical stack</h3>
+            <div class="tags">
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>LangGraph</span>
+              <span>Redis/RQ</span>
+              <span>Ollama</span>
+              <span>Whisper</span>
+              <span>Qdrant</span>
+              <span>Docker</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Khushigajjar/support-ticket-triage"
+                 target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </details>
+
+    <!-- 07: RETAIL DEMAND FORECASTING -->
+    <details class="project-item" id="retail-demand-forecasting">
+      <summary>
+        <span class="project-number">07</span>
+        <div class="project-heading">
+          <p class="project-category">RETAIL ANALYTICS · FORECASTING · MODEL MONITORING</p>
+          <h2>Retail Demand Forecasting &amp; Inventory Reinforcement Learning</h2>
+          <p class="project-short">
+            Retailers need to avoid stockouts without tying up too much money in inventory.
+            In a 12-week simulation, a learned replenishment policy reduced stockout weeks
+            from 236 to 218 across 72 products, at 0.87% higher simulated cost.
+          </p>
+        </div>
+        <span class="project-toggle">View details <b>＋</b></span>
+      </summary>
+
+      <div class="project-content">
+        <div class="project-detail-grid">
+          <div>
+            <h3>The problem</h3>
+            <p>
+              Retailers need to decide how much to order before the next delivery.
+              They also need to know when forecasts have become unreliable after a shift
+              in demand or prices.
+            </p>
+
+            <h3>Results and how I measured them</h3>
+            <p>
+              On 12 held-out weeks covering 72 products, Q-learning raised the share
+              of demand filled from <strong>95.27% to 95.61%</strong> compared with
+              an order-up-to policy. It avoided 18 product-weeks with stockouts at
+              0.87% higher simulated cost. The policy stayed fixed during evaluation.
+            </p>
+            <p>
+              In a separate synthetic monitoring replay, retraining after two consecutive
+              threshold breaches reduced weighted absolute percentage error from
+              <strong>52.12% to 11.70%</strong> over the next two validation weeks.
+            </p>
+
+            <h3>Technical approach</h3>
+            <p>
+              The Streamlit dashboard uses historical transactions to show weekly
+              demand estimates and replay both ordering policies with a one-week
+              delivery lead time. A separate FastAPI workflow compares LightGBM with
+              a seasonal-naive baseline for seven-day forecasts, tracks feature drift
+              and forecast error separately, and checks retrained candidates before promotion.
+            </p>
+          </div>
+
+          <aside class="project-side">
+            <h3>Technical stack</h3>
+            <div class="tags">
+              <span>Python</span>
+              <span>Streamlit</span>
+              <span>Q-learning</span>
+              <span>LightGBM</span>
+              <span>FastAPI</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Khushigajjar/demand-forecasting-drift-and-monitoring"
+                 target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="project-gallery">
+          <img src="assets/images/retail-demand.png"
+               alt="Streamlit dashboard showing product demand history and a four-week estimate"
+               loading="lazy">
+          <img src="assets/images/retail-inventory.png"
+               alt="Inventory replay comparing Q-learning and order-up-to recommendations"
+               loading="lazy">
+        </div>
+      </div>
+    </details>
+
+    <!-- 08: APPLIED MACHINE LEARNING -->
+    <details class="project-item" id="applied-ml">
+      <summary>
+        <span class="project-number">08</span>
 
         <div class="project-heading">
           <p class="project-category">APPLIED MACHINE LEARNING · MODEL DEVELOPMENT</p>
@@ -494,8 +747,9 @@
           <h2>Applied Machine Learning Projects</h2>
 
           <p class="project-short">
-            Three practical projects covering resume ranking,
-            cricket score prediction and used-car price estimation.
+            Estimating the next over in a cricket match and pricing a used car both require
+            predictions from historical data. These projects compared regression models using
+            more than 10,500 over records and 7,254 car listings, respectively.
           </p>
         </div>
 
@@ -505,29 +759,12 @@
       <div class="project-content">
 
         <div class="ml-project">
-          <h3>01. Resume Ranking System</h3>
+          <h3>01. T20 Next-Over Prediction</h3>
 
           <p>
-            Developed a Streamlit application that extracts candidate
-            information from PDF resumes and ZIP collections, then
-            ranks profiles against job-related keywords.
-          </p>
-
-          <ul>
-            <li>PDF resume processing and contact information extraction.</li>
-            <li>spaCy text processing and lemmatisation.</li>
-            <li>Keyword overlap scoring.</li>
-            <li>TF-IDF unigram and bigram cosine similarity.</li>
-            <li>Weighted scoring: 70% keyword overlap and 30% TF-IDF similarity.</li>
-          </ul>
-        </div>
-
-        <div class="ml-project">
-          <h3>02. T20 Next-Over Prediction</h3>
-
-          <p>
-            Developed a cricket data preparation and prediction
-            workflow using more than 10,500 over-level records.
+            Cricket analysts need a short-term estimate of how many runs a team may score.
+            I compared regression models for next-over prediction using more than 10,500
+            over-level records and tracked the experiments with MLflow.
           </p>
 
           <ul>
@@ -540,11 +777,12 @@
         </div>
 
         <div class="ml-project">
-          <h3>03. Used-Car Price Prediction</h3>
+          <h3>02. Used-Car Price Prediction</h3>
 
           <p>
-            Developed price estimation models using a dataset of
-            7,254 used-car records and 13 features.
+            Buyers and sellers need a reference price for comparable used cars.
+            I compared K-Nearest Neighbours and Random Forest price estimates using
+            7,254 used-car records with 13 features.
           </p>
 
           <ul>
@@ -562,9 +800,6 @@
             <span>Python</span>
             <span>Pandas</span>
             <span>scikit-learn</span>
-            <span>spaCy</span>
-            <span>TF-IDF</span>
-            <span>Streamlit</span>
             <span>Selenium</span>
             <span>MLflow</span>
           </div>
